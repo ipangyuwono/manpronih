@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_weight="1"
+    android:orientation="vertical"
+    android:background="@drawable/bg_card"
+    android:padding="16dp"
+    android:gravity="center">
+
+    <FrameLayout
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="#FFF2F2"
+        android:layout_marginBottom="8dp">
+        <ImageView
+            android:id="@+id/imageService"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_gravity="center"
+            android:src="@android:drawable/ic_menu_gallery"
+            android:tint="#2D336B"/>
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/textServiceName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Service"
+        android:textColor="#111827"
+        android:textSize="13sp"/>
+
+</LinearLayout>
+
+
+
+
+
+
+
+
+
+
+
